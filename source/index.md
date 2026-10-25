@@ -1,284 +1,180 @@
-# 📈 AI Trending Watch (2026-10-19)
+# 📈 AI Trending Watch (2026-10-26)
 
 > 毎週自動更新。あなたのClaude Code環境に特化しておすすめを評価。
 
-## 📈 今週のバズ(TOP 12件)
+## 📈 今週のバズ(TOP 10件)
 
-### ⚙️ [anomalyco/opencode](https://github.com/anomalyco/opencode)
+### ⚙️ [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
-★★★★★  **今日★1417** / 累計★216,534 / 成長率0.7%  `定着`
+★★★★★  **今日★636** / 累計★N/A / 成長率N/A  `定着`
 
-オープンソースのコーディングエージェント
+TradingAgents: Multi-Agents LLM Financial Trading Framework
 
-📖 詳説: オープンソースで開発されているコーディングエージェントです。ローカル環境での開発支援やコード生成・編集を高い自由度で実現します。
+> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・今日★636(バズ)・3週以上定着)
 
-💡 かみ砕くと: プログラミングを手伝ってくれるAIツールで、中身が公開されているので誰でも自由に改造や検証ができる、安心して使えるソフトウェアです。
+### ⚙️ [makecindy/cindy](https://github.com/makecindy/cindy)
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★216534・今日★1417(バズ)・3週以上定着)
+★★★★☆  **今日★677** / 累計★N/A / 成長率N/A  `初見`
 
-### ⚙️ [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
+Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
 
-★★★★★  **今日★502** / 累計★76,490 / 成長率0.7%  `定着`
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★677(バズ))
 
-多機能なAIエージェント統合プラットフォーム
+### ⚙️ [Nutlope/hallmark](https://github.com/Nutlope/hallmark)
 
-📖 詳説: 複数のAIエージェントを連携させるオーケストレーション基盤です。適応型メモリ、自己学習、連合学習、ベクトルRAGを統合し、Claude CodeやCodex、Hermesなど複数のLLMプロバイダーとネイティブに連携できます。
+★★★★☆  **今日★1359** / 累計★N/A / 成長率N/A  `2週連続`
 
-💡 かみ砕くと: たくさんのAIロボットをまとめてチームとして動かせる「AIの監督システム」です。チーム全体が経験を覚えて成長しながら、複雑な仕事も分担してこなします。
+Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
-> ⚙️ルール採点 ★5(AI関連キーワード3件・環境プロファイル合致・累計★76490・今日★502(バズ)・3週以上定着)
-
-### ⚙️ [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)
-
-★★★★★  **今日★513** / 累計★10,454 / 成長率4.9%  `初見`
-
-AIエージェント向け長期記憶ソリューション
-
-📖 詳説: コーディングCLIエージェントに長期記憶を持たせ、複数ベンダー間の引き継ぎを容易にするためのソリューションです。エージェントが過去のコンテキストを保持し、セッションをまたいで一貫した支援を提供できます。
-
-💡 かみ砕くと: AIが前の会話の内容をちゃんと覚えていて、次に別ツールに切り替えても同じ続きから話ができるようにする「AI用のノート（記憶帳）」です。
-
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★10454・今日★513(バズ))
-
-### ⚙️ [stablyai/orca](https://github.com/stablyai/orca)
-
-★★★★★  **今日★1146** / 累計★96,584 / 成長率1.2%  `初見`
-
-複数AIエージェントを一元管理するツール
-
-📖 詳説: Grok BotやClaude Codeなど複数のコーディングエージェントを、自分のサブスクリプションで一元的に管理・実行できるプラットフォームです。デスクトップ、モバイル、リモートランタイム環境に対応しています。
-
-💡 かみ砕くと: いろいろなAIツールを1か所からまとめて動かせる「AI作業の司令室」です。スマホでもパソコンでも使えて、自分契約のプランで無駄なく使えます。
-
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★96584・今日★1146(バズ))
-
-### ⚙️ [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-
-★★★★★  **今日★582** / 累計★54,568 / 成長率1.1%  `初見`
-
-全ソフトをAIエージェント対応にするCLI基盤
-
-📖 詳説: あらゆるソフトウェアをAIエージェントから操作可能にするためのCLI基盤です。CLI-Hub（https://clianything.cc/）を中核に、既存ツールをエージェントネイティブなインターフェースに変換します。
-
-💡 かみ砕くと: 普段使うソフトを全部、AIが自動で操作できるようにしてくれる「魔法の翻訳機」です。今あるツールをそのままAIに扱わせることができるようになります。
-
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★54568・今日★582(バズ))
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★1359(バズ))
 
 ### ⚙️ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
-★★★★★  **今日★2098** / 累計★75,252 / 成長率2.8%  `定着`
+★★★★☆  **今日★1588** / 累計★N/A / 成長率N/A  `定着`
 
-完全ローカル動作の音声生成オープンソース
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
-📖 詳説: 完全ローカル環境で動作するElevenLabsの代替OSSです。音声クローニング、音声デザイン、映像吹き替え、ディクテーション、文字起こし、オーディオブック作成までを646言語で実現します。
+> ⚙️ルール採点 ★4(環境プロファイル合致・今日★1588(バズ)・3週以上定着)
 
-💡 かみ砕くと: ネットに繋がずに自分のパソコンで、誰の声でも作ったり、声を別の言語に変えたりできる「無料の音声工房」です。646言語に対応しています。
+### ⚙️ [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
 
-> ⚙️ルール採点 ★5(環境プロファイル合致・累計★75252・今日★2098(バズ)・3週以上定着)
+★★★★☆  **今日★1113** / 累計★N/A / 成長率N/A  `定着`
 
-### ⚙️ [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)
+The design language that makes your AI harness better at design.
 
-★★★★★  **今日★155** / 累計★138,580 / 成長率0.1%  `定着`
+> ⚙️ルール採点 ★4(環境プロファイル合致・今日★1113(バズ)・3週以上定着)
 
-ノード式の高性能画像生成GUI/エンジン
+### ⚙️ [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
 
-📖 詳説: グラフ/ノードインターフェースによる画像生成AIのGUI、API、バックエンドです。モジュラー設計により柔軟にパイプラインを構成でき、世界最速クラスのローカル推論エンジンを誇ります。
+★★★★☆  **今日★2874** / 累計★N/A / 成長率N/A  `2週連続`
 
-💡 かみ砕くと: パーツを線でつないでいく「ブロック遊び」のような感覚で、AI画像生成を自由自在に組み立てられるツールです。驚くほど高速で、自分のパソコンでサクサク動きます。
+A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★138580・3週以上定着)
+> ⚙️ルール採点 ★4(AI関連キーワード2件・環境プロファイル合致・今日★2874(バズ))
 
-### ⚙️ [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search)
+### ⚙️ [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
 
-★★★★☆  **今日★2213** / 累計★53,031 / 成長率4.2%  `初見`
+★★★★☆  **今日★179** / 累計★N/A / 成長率N/A  `初見`
 
-AIで求人応募を自動化するフレームワーク
+Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.
 
-📖 詳説: Claude Code上で動作するAI就職活動フレームワークです。求人の評価、CV（履歴書）の最適化、カバーレターの作成、面接準備までを自動化します。フォークして自分のマシン上で実行・所有できる構成です。
+> ⚙️ルール採点 ★4(AI関連キーワード5件・環境プロファイル合致)
 
-💡 かみ砕くと: AIがあなたの代わりに求人探しから面接準備まで手伝ってくれる、就職活動の強力な助っ人です。自分のパソコンで動くので、情報は外に漏れず安心して使えます。
+### ⚙️ [coollabsio/coolify](https://github.com/coollabsio/coolify)
 
-> ⚙️ルール採点 ★4(環境プロファイル合致・累計★53031・今日★2213(バズ))
+★★★☆☆  **今日★192** / 累計★N/A / 成長率N/A  `初見`
 
-### ⚙️ [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
+An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
-★★★★☆  **今日★1187** / 累計★42,651 / 成長率2.8%  `初見`
+> ⚙️ルール採点 ★3(AI関連キーワード1件・環境プロファイル合致)
 
-Claude Code公式プラグインディレクトリ
+### ⚙️ [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck)
 
-📖 詳説: Anthropicが公式に管理する、Claude Code向けの高品質なプラグイン群のディレクトリです。信頼できる拡張機能を一元的に確認・導入できます。
+★★☆☆☆  **今日★657** / 累計★N/A / 成長率N/A  `初見`
 
-💡 かみ砕くと: Claude CodeというAIツールに新しい機能を追加できる「公式の拡張機能カタログ」です。品質が保証されたものだけが揃っているので安心して使えます。
+A Tiny biped duck robot 🦆
 
-> ⚙️ルール採点 ★4(環境プロファイル合致・累計★42651・今日★1187(バズ))
+> ⚙️ルール採点 ★2(今日★657(バズ))
 
-### ⚙️ [cursor/plugins](https://github.com/cursor/plugins)
+### ⚙️ [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu)
 
-★★★☆☆  **今日★351** / 累計★12,721 / 成長率2.8%  `初見`
+★☆☆☆☆  **今日★255** / 累計★N/A / 成長率N/A  `初見`
 
-Cursorプラグイン仕様と公式プラグイン
-
-📖 詳説: Cursorエディタ向けのプラグイン仕様と、公式に提供されるプラグインのリポジトリです。プラグイン開発者が仕様に準拠して機能を拡張できます。
-
-💡 かみ砕くと: AI搭載エディタ「Cursor」をもっと便利にするための公式拡張機能と、その作り方のルールがまとめられたところです。
-
-> ⚙️ルール採点 ★3(環境プロファイル合致・累計★12721)
-
-
-## 🌱 定着中(3週以上・4件)
-
-### ⚙️ [anomalyco/opencode](https://github.com/anomalyco/opencode)
-
-★★★★★  **今日★1417** / 累計★216,534 / 成長率0.7%  `定着`
-
-オープンソースのコーディングエージェント
-
-📖 詳説: オープンソースで開発されているコーディングエージェントです。ローカル環境での開発支援やコード生成・編集を高い自由度で実現します。
-
-💡 かみ砕くと: プログラミングを手伝ってくれるAIツールで、中身が公開されているので誰でも自由に改造や検証ができる、安心して使えるソフトウェアです。
-
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★216534・今日★1417(バズ)・3週以上定着)
-
-### ⚙️ [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
-
-★★★★★  **今日★502** / 累計★76,490 / 成長率0.7%  `定着`
-
-多機能なAIエージェント統合プラットフォーム
-
-📖 詳説: 複数のAIエージェントを連携させるオーケストレーション基盤です。適応型メモリ、自己学習、連合学習、ベクトルRAGを統合し、Claude CodeやCodex、Hermesなど複数のLLMプロバイダーとネイティブに連携できます。
-
-💡 かみ砕くと: たくさんのAIロボットをまとめてチームとして動かせる「AIの監督システム」です。チーム全体が経験を覚えて成長しながら、複雑な仕事も分担してこなします。
-
-> ⚙️ルール採点 ★5(AI関連キーワード3件・環境プロファイル合致・累計★76490・今日★502(バズ)・3週以上定着)
-
-### ⚙️ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
-
-★★★★★  **今日★2098** / 累計★75,252 / 成長率2.8%  `定着`
-
-完全ローカル動作の音声生成オープンソース
-
-📖 詳説: 完全ローカル環境で動作するElevenLabsの代替OSSです。音声クローニング、音声デザイン、映像吹き替え、ディクテーション、文字起こし、オーディオブック作成までを646言語で実現します。
-
-💡 かみ砕くと: ネットに繋がずに自分のパソコンで、誰の声でも作ったり、声を別の言語に変えたりできる「無料の音声工房」です。646言語に対応しています。
-
-> ⚙️ルール採点 ★5(環境プロファイル合致・累計★75252・今日★2098(バズ)・3週以上定着)
-
-### ⚙️ [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)
-
-★★★★★  **今日★155** / 累計★138,580 / 成長率0.1%  `定着`
-
-ノード式の高性能画像生成GUI/エンジン
-
-📖 詳説: グラフ/ノードインターフェースによる画像生成AIのGUI、API、バックエンドです。モジュラー設計により柔軟にパイプラインを構成でき、世界最速クラスのローカル推論エンジンを誇ります。
-
-💡 かみ砕くと: パーツを線でつないでいく「ブロック遊び」のような感覚で、AI画像生成を自由自在に組み立てられるツールです。驚くほど高速で、自分のパソコンでサクサク動きます。
-
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★138580・3週以上定着)
-
-
-## 🆕 新着(9件)
-
-### ⚙️ [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)
-
-★★★★★  **今日★513** / 累計★10,454 / 成長率4.9%  `初見`
-
-AIエージェント向け長期記憶ソリューション
-
-📖 詳説: コーディングCLIエージェントに長期記憶を持たせ、複数ベンダー間の引き継ぎを容易にするためのソリューションです。エージェントが過去のコンテキストを保持し、セッションをまたいで一貫した支援を提供できます。
-
-💡 かみ砕くと: AIが前の会話の内容をちゃんと覚えていて、次に別ツールに切り替えても同じ続きから話ができるようにする「AI用のノート（記憶帳）」です。
-
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★10454・今日★513(バズ))
-
-### ⚙️ [stablyai/orca](https://github.com/stablyai/orca)
-
-★★★★★  **今日★1146** / 累計★96,584 / 成長率1.2%  `初見`
-
-複数AIエージェントを一元管理するツール
-
-📖 詳説: Grok BotやClaude Codeなど複数のコーディングエージェントを、自分のサブスクリプションで一元的に管理・実行できるプラットフォームです。デスクトップ、モバイル、リモートランタイム環境に対応しています。
-
-💡 かみ砕くと: いろいろなAIツールを1か所からまとめて動かせる「AI作業の司令室」です。スマホでもパソコンでも使えて、自分契約のプランで無駄なく使えます。
-
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★96584・今日★1146(バズ))
-
-### ⚙️ [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-
-★★★★★  **今日★582** / 累計★54,568 / 成長率1.1%  `初見`
-
-全ソフトをAIエージェント対応にするCLI基盤
-
-📖 詳説: あらゆるソフトウェアをAIエージェントから操作可能にするためのCLI基盤です。CLI-Hub（https://clianything.cc/）を中核に、既存ツールをエージェントネイティブなインターフェースに変換します。
-
-💡 かみ砕くと: 普段使うソフトを全部、AIが自動で操作できるようにしてくれる「魔法の翻訳機」です。今あるツールをそのままAIに扱わせることができるようになります。
-
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★54568・今日★582(バズ))
-
-### ⚙️ [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search)
-
-★★★★☆  **今日★2213** / 累計★53,031 / 成長率4.2%  `初見`
-
-AIで求人応募を自動化するフレームワーク
-
-📖 詳説: Claude Code上で動作するAI就職活動フレームワークです。求人の評価、CV（履歴書）の最適化、カバーレターの作成、面接準備までを自動化します。フォークして自分のマシン上で実行・所有できる構成です。
-
-💡 かみ砕くと: AIがあなたの代わりに求人探しから面接準備まで手伝ってくれる、就職活動の強力な助っ人です。自分のパソコンで動くので、情報は外に漏れず安心して使えます。
-
-> ⚙️ルール採点 ★4(環境プロファイル合致・累計★53031・今日★2213(バズ))
-
-### ⚙️ [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
-
-★★★★☆  **今日★1187** / 累計★42,651 / 成長率2.8%  `初見`
-
-Claude Code公式プラグインディレクトリ
-
-📖 詳説: Anthropicが公式に管理する、Claude Code向けの高品質なプラグイン群のディレクトリです。信頼できる拡張機能を一元的に確認・導入できます。
-
-💡 かみ砕くと: Claude CodeというAIツールに新しい機能を追加できる「公式の拡張機能カタログ」です。品質が保証されたものだけが揃っているので安心して使えます。
-
-> ⚙️ルール採点 ★4(環境プロファイル合致・累計★42651・今日★1187(バズ))
-
-### ⚙️ [mlabonne/llm-course](https://github.com/mlabonne/llm-course)
-
-★★★★☆  **今日★81** / 累計★84,001 / 成長率0.1%  `初見`
-
-LLM学習コース（ロードマップ付き）
-
-📖 詳説: 大規模言語モデル（LLM）の理論から実装までを学べるコースです。ロードマップとColabノートブックが用意されており、ハンズオン形式で基礎から応用まで習得できます。
-
-💡 かみ砕くと: 最新のAIの頭脳「LLM」について、ゼロから学べる入門コースです。実際に手を動かしながら練習できる教材もついているので、独学でもしっかり身につきます。
-
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★84001)
-
-### ⚙️ [cursor/plugins](https://github.com/cursor/plugins)
-
-★★★☆☆  **今日★351** / 累計★12,721 / 成長率2.8%  `初見`
-
-Cursorプラグイン仕様と公式プラグイン
-
-📖 詳説: Cursorエディタ向けのプラグイン仕様と、公式に提供されるプラグインのリポジトリです。プラグイン開発者が仕様に準拠して機能を拡張できます。
-
-💡 かみ砕くと: AI搭載エディタ「Cursor」をもっと便利にするための公式拡張機能と、その作り方のルールがまとめられたところです。
-
-> ⚙️ルール採点 ★3(環境プロファイル合致・累計★12721)
-
-### ⚙️ [android/skills](https://github.com/android/skills)
-
-★☆☆☆☆  **今日★381** / 累計★8,748 / 成長率4.4%  `初見`
-
-
+紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据
 
 > ⚙️ルール採点 ★1(機械判定(要因弱))
 
-### ⚙️ [Kruk2/jasna](https://github.com/Kruk2/jasna)
 
-★☆☆☆☆  **今日★115** / 累計★2,380 / 成長率4.8%  `初見`
+## 🌱 定着中(3週以上・3件)
 
-動画復元ツール
+### ⚙️ [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
-📖 詳説: 損傷した映像や低画質な映像を復元するための動画復元ツールです。機械学習ベースのアルゴリズムにより、画質の改善を行います。
+★★★★★  **今日★636** / 累計★N/A / 成長率N/A  `定着`
 
-💡 かみ砕くと: 古くて傷んだ動画やボヤけた映像を、できるだけきれいに蘇らせてくれる「動画のお直し屋さん」です。
+TradingAgents: Multi-Agents LLM Financial Trading Framework
+
+> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・今日★636(バズ)・3週以上定着)
+
+### ⚙️ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+
+★★★★☆  **今日★1588** / 累計★N/A / 成長率N/A  `定着`
+
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+
+> ⚙️ルール採点 ★4(環境プロファイル合致・今日★1588(バズ)・3週以上定着)
+
+### ⚙️ [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+
+★★★★☆  **今日★1113** / 累計★N/A / 成長率N/A  `定着`
+
+The design language that makes your AI harness better at design.
+
+> ⚙️ルール採点 ★4(環境プロファイル合致・今日★1113(バズ)・3週以上定着)
+
+
+## 🆕 新着(8件)
+
+### ⚙️ [makecindy/cindy](https://github.com/makecindy/cindy)
+
+★★★★☆  **今日★677** / 累計★N/A / 成長率N/A  `初見`
+
+Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
+
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★677(バズ))
+
+### ⚙️ [Nutlope/hallmark](https://github.com/Nutlope/hallmark)
+
+★★★★☆  **今日★1359** / 累計★N/A / 成長率N/A  `2週連続`
+
+Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★1359(バズ))
+
+### ⚙️ [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+
+★★★★☆  **今日★2874** / 累計★N/A / 成長率N/A  `2週連続`
+
+A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+
+> ⚙️ルール採点 ★4(AI関連キーワード2件・環境プロファイル合致・今日★2874(バズ))
+
+### ⚙️ [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
+
+★★★★☆  **今日★179** / 累計★N/A / 成長率N/A  `初見`
+
+Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.
+
+> ⚙️ルール採点 ★4(AI関連キーワード5件・環境プロファイル合致)
+
+### ⚙️ [coollabsio/coolify](https://github.com/coollabsio/coolify)
+
+★★★☆☆  **今日★192** / 累計★N/A / 成長率N/A  `初見`
+
+An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
+
+> ⚙️ルール採点 ★3(AI関連キーワード1件・環境プロファイル合致)
+
+### ⚙️ [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck)
+
+★★☆☆☆  **今日★657** / 累計★N/A / 成長率N/A  `初見`
+
+A Tiny biped duck robot 🦆
+
+> ⚙️ルール採点 ★2(今日★657(バズ))
+
+### ⚙️ [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)
+
+★★☆☆☆  **今日★52** / 累計★N/A / 成長率N/A  `初見`
+
+Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need
+
+> ⚙️ルール採点 ★2(環境プロファイル合致)
+
+### ⚙️ [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu)
+
+★☆☆☆☆  **今日★255** / 累計★N/A / 成長率N/A  `初見`
+
+紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据
 
 > ⚙️ルール採点 ★1(機械判定(要因弱))
 
@@ -287,13 +183,13 @@ Cursorプラグイン仕様と公式プラグイン
 
 ## 📊 在庫健全性
 
-- active/pending: **58件**
+- active/pending: **11件**
 - 平均滞在: **14日**
 - プロファイル鮮度: **0日**
 - archived: 0 / declined: 0
 
 ## 🤖 今週の評価コスト
 
-- **$0.0017** / 13件評価
-- 評価方法: rule_fallback:13
-- 週$20キャップ対比: 0.01%
+- **$0.0000** / 11件評価
+- 評価方法: rule_fallback:11
+- 週$20キャップ対比: 0.00%
