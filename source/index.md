@@ -1,203 +1,235 @@
-# 📈 AI Trending Watch (2026-11-16)
+# 📈 AI Trending Watch (2026-11-23)
 
 > 毎週自動更新。あなたのClaude Code環境に特化しておすすめを評価。
 
-## 📈 今週のバズ(TOP 11件)
-
-### ⚙️ [dream-num/univer](https://github.com/dream-num/univer)
-
-★★★★★  **今日★1041** / 累計★25,584 / 成長率4.1%  `2週連続`
-
-Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
-
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★25584・今日★1041(バズ))
-
-### ⚙️ [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
-
-★★★★★  **今日★860** / 累計★11,811 / 成長率7.3%  `初見`
-
-The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
-
-> ⚙️ルール採点 ★5(AI関連キーワード3件・環境プロファイル合致・累計★11811・今日★860(バズ))
-
-### ⚙️ [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-
-★★★★★  **今日★718** / 累計★56,887 / 成長率1.3%  `初見`
-
-Chrome DevTools for coding agents
-
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★56887・今日★718(バズ))
-
-### ⚙️ [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-
-★★★★★  **今日★688** / 累計★52,031 / 成長率1.3%  `定着`
-
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-
-> ⚙️ルール採点 ★5(AI関連キーワード3件・環境プロファイル合致・累計★52031・今日★688(バズ)・3週以上定着)
-
-### ⚙️ [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
-
-★★★★☆  **今日★393** / 累計★17,821 / 成長率2.2%  `初見`
-
-AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★17821)
-
-### ⚙️ [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
-
-★★★★☆  **今日★248** / 累計★9,268 / 成長率2.7%  `初見`
-
-A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-
-> ⚙️ルール採点 ★4(AI関連キーワード4件・環境プロファイル合致)
-
-### ⚙️ [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
-
-★★★★☆  **今日★1220** / 累計★7,114 / 成長率17.2%  `初見`
-
-Keep your coding agent up to date with the latest web best practices
-
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★1220(バズ))
-
-### ⚙️ [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
-
-★★★★☆  **今日★707** / 累計★5,506 / 成長率12.8%  `初見`
-
-Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
-
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★707(バズ))
-
-### ⚙️ [Tencent/LoopForge](https://github.com/Tencent/LoopForge)
-
-★★★☆☆  **今日★484** / 累計★1,447 / 成長率33.5%  `初見`
-
-Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
-
-> ⚙️ルール採点 ★3(AI関連キーワード2件・環境プロファイル合致)
+## 📈 今週のバズ(TOP 16件)
 
 ### ⚙️ [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 
-★★★☆☆  **今日★221** / 累計★6,385 / 成長率3.5%  `初見`
+★★★★★  **今日★1721** / 累計★17,723 / 成長率9.7%  `2週連続`
 
 A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
-> ⚙️ルール採点 ★3(AI関連キーワード1件・環境プロファイル合致)
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★17723・今日★1721(バズ))
 
+### ⚙️ [obra/superpowers](https://github.com/obra/superpowers)
 
-## 🌱 定着中(3週以上・1件)
+★★★★★  **今日★785** / 累計★324,135 / 成長率0.2%  `2週連続`
 
-### ⚙️ [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+An agentic skills framework & software development methodology that works.
 
-★★★★★  **今日★688** / 累計★52,031 / 成長率1.3%  `定着`
+> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★324135・今日★785(バズ))
 
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+### ⚙️ [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 
-> ⚙️ルール採点 ★5(AI関連キーワード3件・環境プロファイル合致・累計★52031・今日★688(バズ)・3週以上定着)
+★★★★★  **今日★687** / 累計★62,748 / 成長率1.1%  `2週連続`
 
+"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
 
-## 🆕 新着(11件)
+> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★62748・今日★687(バズ))
 
-### ⚙️ [dream-num/univer](https://github.com/dream-num/univer)
+### ⚙️ [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
-★★★★★  **今日★1041** / 累計★25,584 / 成長率4.1%  `2週連続`
+★★★★★  **今日★910** / 累計★207,003 / 成長率0.4%  `定着`
 
-Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★25584・今日★1041(バズ))
+> ⚙️ルール採点 ★5(AI関連キーワード4件・環境プロファイル合致・累計★207003・今日★910(バズ)・3週以上定着)
 
-### ⚙️ [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
+### ⚙️ [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
 
-★★★★★  **今日★860** / 累計★11,811 / 成長率7.3%  `初見`
+★★★★★  **今日★513** / 累計★70,276 / 成長率0.7%  `定着`
 
-The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
-> ⚙️ルール採点 ★5(AI関連キーワード3件・環境プロファイル合致・累計★11811・今日★860(バズ))
+> ⚙️ルール採点 ★5(環境プロファイル合致・累計★70276・今日★513(バズ)・3週以上定着)
 
-### ⚙️ [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+### ⚙️ [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-★★★★★  **今日★718** / 累計★56,887 / 成長率1.3%  `初見`
+★★★★★  **今日★673** / 累計★72,685 / 成長率0.9%  `初見`
 
-Chrome DevTools for coding agents
+AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★56887・今日★718(バズ))
-
-### ⚙️ [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
-
-★★★★☆  **今日★393** / 累計★17,821 / 成長率2.2%  `初見`
-
-AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★17821)
+> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★72685・今日★673(バズ))
 
 ### ⚙️ [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 
-★★★★☆  **今日★248** / 累計★9,268 / 成長率2.7%  `初見`
+★★★★★  **今日★516** / 累計★11,899 / 成長率4.3%  `2週連続`
 
 A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 
-> ⚙️ルール採点 ★4(AI関連キーワード4件・環境プロファイル合致)
+> ⚙️ルール採点 ★5(AI関連キーワード4件・環境プロファイル合致・累計★11899・今日★516(バズ))
 
-### ⚙️ [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+### ⚙️ [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
 
-★★★★☆  **今日★1220** / 累計★7,114 / 成長率17.2%  `初見`
+★★★★★  **今日★537** / 累計★76,800 / 成長率0.7%  `初見`
 
-Keep your coding agent up to date with the latest web best practices
+There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
 
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★1220(バズ))
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★76800・今日★537(バズ))
 
-### ⚙️ [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
+### ⚙️ [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
 
-★★★★☆  **今日★707** / 累計★5,506 / 成長率12.8%  `初見`
+★★★★★  **今日★640** / 累計★13,407 / 成長率4.8%  `初見`
 
-Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.
 
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★707(バズ))
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★13407・今日★640(バズ))
 
-### ⚙️ [Tencent/LoopForge](https://github.com/Tencent/LoopForge)
+### ⚙️ [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
 
-★★★☆☆  **今日★484** / 累計★1,447 / 成長率33.5%  `初見`
+★★★★☆  **今日★473** / 累計★68,625 / 成長率0.7%  `初見`
 
-Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
+🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 
-> ⚙️ルール採点 ★3(AI関連キーワード2件・環境プロファイル合致)
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★68625)
 
-### ⚙️ [ggml-org/ggml](https://github.com/ggml-org/ggml)
 
-★★★☆☆  **今日★53** / 累計★15,895 / 成長率0.3%  `初見`
+## 🌱 定着中(3週以上・2件)
 
-Tensor library for machine learning
+### ⚙️ [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
-> ⚙️ルール採点 ★3(環境プロファイル合致・累計★15895)
+★★★★★  **今日★910** / 累計★207,003 / 成長率0.4%  `定着`
+
+Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+
+> ⚙️ルール採点 ★5(AI関連キーワード4件・環境プロファイル合致・累計★207003・今日★910(バズ)・3週以上定着)
+
+### ⚙️ [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+
+★★★★★  **今日★513** / 累計★70,276 / 成長率0.7%  `定着`
+
+Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+
+> ⚙️ルール採点 ★5(環境プロファイル合致・累計★70276・今日★513(バズ)・3週以上定着)
+
+
+## 🆕 新着(14件)
 
 ### ⚙️ [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 
-★★★☆☆  **今日★221** / 累計★6,385 / 成長率3.5%  `初見`
+★★★★★  **今日★1721** / 累計★17,723 / 成長率9.7%  `2週連続`
 
 A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
-> ⚙️ルール採点 ★3(AI関連キーワード1件・環境プロファイル合致)
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★17723・今日★1721(バズ))
 
-### ⚙️ [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
+### ⚙️ [obra/superpowers](https://github.com/obra/superpowers)
 
-★★★☆☆  **今日★205** / 累計★1,635 / 成長率12.5%  `初見`
+★★★★★  **今日★785** / 累計★324,135 / 成長率0.2%  `2週連続`
 
-Multi-tier framework for evaluating AI agent skills with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.
+An agentic skills framework & software development methodology that works.
 
-> ⚙️ルール採点 ★3(AI関連キーワード2件・環境プロファイル合致)
+> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★324135・今日★785(バズ))
+
+### ⚙️ [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+
+★★★★★  **今日★687** / 累計★62,748 / 成長率1.1%  `2週連続`
+
+"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
+
+> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★62748・今日★687(バズ))
+
+### ⚙️ [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+
+★★★★★  **今日★673** / 累計★72,685 / 成長率0.9%  `初見`
+
+AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+
+> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★72685・今日★673(バズ))
+
+### ⚙️ [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+
+★★★★★  **今日★516** / 累計★11,899 / 成長率4.3%  `2週連続`
+
+A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+
+> ⚙️ルール採点 ★5(AI関連キーワード4件・環境プロファイル合致・累計★11899・今日★516(バズ))
+
+### ⚙️ [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
+
+★★★★★  **今日★537** / 累計★76,800 / 成長率0.7%  `初見`
+
+There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
+
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★76800・今日★537(バズ))
+
+### ⚙️ [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+
+★★★★★  **今日★640** / 累計★13,407 / 成長率4.8%  `初見`
+
+AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.
+
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★13407・今日★640(バズ))
+
+### ⚙️ [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+
+★★★★☆  **今日★473** / 累計★68,625 / 成長率0.7%  `初見`
+
+🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★68625)
+
+### ⚙️ [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
+
+★★★★☆  **今日★617** / 累計★3,954 / 成長率15.6%  `初見`
+
+Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 112 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+
+> ⚙️ルール採点 ★4(AI関連キーワード2件・環境プロファイル合致・今日★617(バズ))
+
+### ⚙️ [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
+
+★★★★☆  **今日★395** / 累計★14,393 / 成長率2.7%  `初見`
+
+The open-source agent for CI/CD reliability.
+
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★14393)
+
+### ⚙️ [cursor/plugins](https://github.com/cursor/plugins)
+
+★★★☆☆  **今日★301** / 累計★18,424 / 成長率1.6%  `2週連続`
+
+Cursor plugin specification and official plugins
+
+> ⚙️ルール採点 ★3(環境プロファイル合致・累計★18424)
+
+### ⚙️ [nginx/nginx](https://github.com/nginx/nginx)
+
+★★★☆☆  **今日★168** / 累計★32,881 / 成長率0.5%  `初見`
+
+The official NGINX Open Source repository.
+
+> ⚙️ルール採点 ★3(環境プロファイル合致・累計★32881)
+
+### ⚙️ [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
+
+★★★☆☆  **今日★155** / 累計★12,087 / 成長率1.3%  `初見`
+
+OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+
+> ⚙️ルール採点 ★3(環境プロファイル合致・累計★12087)
+
+### ⚙️ [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
+
+★★★☆☆  **今日★690** / 累計★15,094 / 成長率4.6%  `初見`
+
+The only downloader you need. 下载器的集大成者。
+
+> ⚙️ルール採点 ★3(累計★15094・今日★690(バズ))
 
 
 ---
 
 ## 📊 在庫健全性
 
-- active/pending: **26件**
+- active/pending: **38件**
 - 平均滞在: **14日**
 - プロファイル鮮度: **0日**
 - archived: 0 / declined: 0
 
 ## 🤖 今週の評価コスト
 
-- **$0.0051** / 12件評価
-- 評価方法: rule_fallback:12
-- 週$20キャップ対比: 0.03%
+- **$0.0032** / 16件評価
+- 評価方法: rule_fallback:16
+- 週$20キャップ対比: 0.02%
