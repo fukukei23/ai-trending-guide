@@ -1,235 +1,299 @@
-# 📈 AI Trending Watch (2026-11-30)
+# 📈 AI Trending Watch (2026-12-07)
 
 > 毎週自動更新。あなたのClaude Code環境に特化しておすすめを評価。
 
-## 📈 今週のバズ(TOP 15件)
+## 📈 今週のバズ(TOP 12件)
 
-### ⚙️ [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+### ⚙️ [Niko1221/Strata](https://github.com/Niko1221/Strata)
 
-★★★★★  **今日★1219** / 累計★28,534 / 成長率4.3%  `定着`
+★★★★★  **今日★1171** / 累計★53,731 / 成長率2.2%  `初見`
 
-A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+任意の端末で大型AIモデルを実行
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★28534・今日★1219(バズ)・3週以上定着)
+📖 詳説: Windows、Linux、macOS向けのAI推論エンジン「Strata」を提供一个-clickで導入し、Intel、AMD、NVIDIA、Appleの各ハードウェア上で大型AIモデルを利用できます。ローカル環境でのモデル実行を簡素化できます。
 
-### ⚙️ [obra/superpowers](https://github.com/obra/superpowers)
+💡 かみ砕くと: 自分のパソコンに大型のAIモデル Zaludovati一つ一つ
 
-★★★★★  **今日★825** / 累計★329,868 / 成長率0.2%  `定着`
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★53731・今日★1171(バズ))
 
-An agentic skills framework & software development methodology that works.
+### ⚙️ [Infisical/infisical](https://github.com/Infisical/infisical)
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★329868・今日★825(バズ)・3週以上定着)
+★★★★★  **今日★702** / 累計★32,558 / 成長率2.2%  `初見`
 
-### ⚙️ [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+認証情報を守る开源安全管理基盤
 
-★★★★★  **今日★617** / 累計★68,147 / 成長率0.9%  `定着`
+📖 詳説: シークレット、証明書、アクセス制御、AIエージェントの認証情報を管理するオープンソース・プラットフォームです。-centralizedな鍵管理とライフサイクル管理を提供し、アプリケーション開発や運用全体のセキュリティを向上できます。
 
-"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
+💡 かみ砕くと: Tradeの鍵やパスワード、証明書などを一か所に安全に保管し、使う人・AI可以通过をまとめて管理できる仕組みです。
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★68147・今日★617(バズ)・3週以上定着)
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★32558・今日★702(バズ))
 
-### ⚙️ [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+### ⚙️ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
-★★★★★  **今日★657** / 累計★212,937 / 成長率0.3%  `定着`
+★★★★★  **今日★736** / 累計★124,485 / 成長率0.6%  `定着`
 
-Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+完全ローカル型の音声制作ツール
 
-> ⚙️ルール採点 ★5(AI関連キーワード4件・環境プロファイル合致・累計★212937・今日★657(バズ)・3週以上定着)
+📖 詳説: ElevenLabsの代替となるオープンソース・完全ローカル音声スタジオです。音声クローン、音声デザイン、動画の吹き替え、音声入力、文字起こし、Audiobook生成を646言語で利用できます。
 
-### ⚙️ [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+💡 かみ砕くと: 音声をすべて自分のパソコン内で作れる、数学の作業場です。人の声を真似た音声や、音声入力による文字起こしもできます。
 
-★★★★★  **今日★532** / 累計★75,462 / 成長率0.7%  `定着`
+> ⚙️ルール採点 ★5(環境プロファイル合致・累計★124485・今日★736(バズ)・3週以上定着)
 
-Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+### ⚙️ [jundot/omlx](https://github.com/jundot/omlx)
 
-> ⚙️ルール採点 ★5(環境プロファイル合致・累計★75462・今日★532(バズ)・3週以上定着)
+★★★★☆  **今日★307** / 累計★24,744 / 成長率1.2%  `初見`
 
-### ⚙️ [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+Apple Silicon向けLLM推論サーバ
 
-★★★★★  **今日★556** / 累計★77,451 / 成長率0.7%  `初見`
+📖 詳説: Apple Silicon向けに、連続バッチ処理とSSDキャッシュを備えたLLM推論サーバを提供します。macOSのメニューバーから管理でき、モデル资源配置やサーバ運用をGUIで行えます。
 
-AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+💡 かみ砕くと: 苹果.catalogが作った、自分のパソコンでAIを動かすための道具です。複数の依頼をまとめて処理し、ipuを保存して次的な動きもpuuします。
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★77451・今日★556(バズ))
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★24744)
 
-### ⚙️ [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+### ⚙️ [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-★★★★★  **今日★329** / 累計★14,268 / 成長率2.3%  `定着`
+★★★★☆  **今日★405** / 累計★61,324 / 成長率0.7%  `2週連続`
 
-A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+コーディングAI向けChrome DevTools連携
 
-> ⚙️ルール採点 ★5(AI関連キーワード4件・環境プロファイル合致・累計★14268・3週以上定着)
+📖 詳説: Chrome DevToolsの機能をコーディングエージェントへ提供するためのMCPサーバーです。ブラウザの構造やネットワーク、通信の問題をAIに調査・分析させ、Webアプリの実装やデバッグを自動化できます。
 
-### ⚙️ [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+💡 かみ砕くと: AIにWebアプリケーションの不具合や仕組みを調べられるようにした道具です。人がブラウザを見て確認する作業の一部もAIに任せられます。
 
-★★★★★  **今日★559** / 累計★18,624 / 成長率3.0%  `2週連続`
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★61324)
 
-AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+### ⚙️ [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★18624・今日★559(バズ))
+★★★★☆  **今日★2810** / 累計★7,235 / 成長率38.8%  `初見`
 
-### ⚙️ [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+工程・発案をAI用構成へ変換
 
-★★★★☆  **今日★355** / 累計★72,959 / 成長率0.5%  `2週連続`
+📖 詳説: 任意のプロセス、アイデア、問題をICMワークスペースへ設計するエージェントスキルです。フォルダ構成をエージェントアーキテクチャとして割り当て、既存フォルダも同じ構造へ再編成できます。
 
-🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+💡 かみ砕くと: 作業の手順や考えを、AIが迷わず扱える整理されたフォルダに組み替える仕組みです。今ある作業フォルダもpersistentな形に整えられます。
 
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★72959)
+> ⚙️ルール採点 ★4(AI関連キーワード2件・環境プロファイル合致・今日★2810(バズ))
 
-### ⚙️ [cursor/plugins](https://github.com/cursor/plugins)
+### ⚙️ [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
-★★★★☆  **今日★177** / 累計★20,374 / 成長率0.9%  `定着`
+★★★★☆  **今日★476** / 累計★81,645 / 成長率0.6%  `2週連続`
 
-Cursor plugin specification and official plugins
+LLM・拡散モデルの実行訓練UI
 
-> ⚙️ルール採点 ★4(環境プロファイル合致・累計★20374・3週以上定着)
+📖 詳説: LLMと拡散モデルをローカルで実行・訓練するためのGUIを提供します。GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUXなど、多くの形式やモデルに対応します。
 
+💡 かみ砕くと: 自分でパソコン上にAIモデルを置くための画面です。大きなモデルを動かしたり、自分のデータを使ってさらに学びさせたりできます。
 
-## 🌱 定着中(3週以上・7件)
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★81645)
 
-### ⚙️ [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+### ⚙️ [thesysdev/openui](https://github.com/thesysdev/openui)
 
-★★★★★  **今日★1219** / 累計★28,534 / 成長率4.3%  `定着`
+★★★★☆  **今日★1055** / 累計★19,243 / 成長率5.5%  `初見`
 
-A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+生成AI向けUIのオープン標準
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★28534・今日★1219(バズ)・3週以上定着)
+📖 詳説: 生成AIがインタラクティブなユーザーインターフェースを組み立てるためのオープン标准和仕様です。アプリとAIの描画方式を共通化し、UI生成の相互運用性と再現性の向上を目指します。
 
-### ⚙️ [obra/superpowers](https://github.com/obra/superpowers)
+💡 かみ砕くと: AIが画面やボタンを作る際に、どのやり方でつくればよいかをまとめた共通ルールです。differentなAIツールとアプリの間でUIを共有しやすくします。
 
-★★★★★  **今日★825** / 累計★329,868 / 成長率0.2%  `定着`
+> ⚙️ルール採点 ★4(環境プロファイル合致・累計★19243・今日★1055(バズ))
 
-An agentic skills framework & software development methodology that works.
+### ⚙️ [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★329868・今日★825(バズ)・3週以上定着)
+★★★☆☆  **今日★357** / 累計★3,565 / 成長率10.0%  `初見`
 
-### ⚙️ [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+WhatsApp連携のセルフホストCRM
 
-★★★★★  **今日★617** / 累計★68,147 / 成長率0.9%  `定着`
+📖 詳説: WhatsAppの共有受信箱、連絡先管理、销售パイプライン、一斉送信、no-code自動化を備えた、セルフホスト可能なCRMテンプレートです。Forkやブランド変更を行いptacondition在自己的環境で運営できます。
 
-"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
+💡 かみ砕くと: WhatsAppの顧客対応と販売管理を、自分のサーバーでまとめて行うための雛形です。定型作業はコードを書かずに自動化できます。
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★68147・今日★617(バズ)・3週以上定着)
+> ⚙️ルール採点 ★3(AI関連キーワード1件・環境プロファイル合致)
 
-### ⚙️ [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+### ⚙️ [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
 
-★★★★★  **今日★657** / 累計★212,937 / 成長率0.3%  `定着`
+★★☆☆☆  **今日★276** / 累計★91,676 / 成長率0.3%  `初見`
 
-Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+Bitcoin Coreの統合・開発ツリー
 
-> ⚙️ルール採点 ★5(AI関連キーワード4件・環境プロファイル合致・累計★212937・今日★657(バズ)・3週以上定着)
+📖 詳説: Bitcoin Coreの統合ブランチと開発用ステージングツリーを提供する公式リポジトリです。Bitcoin Improvement Proposalの統合や、新機能の検証を行えます。
 
-### ⚙️ [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+💡 かみ砕くと: 现行のBitcoinというAppealを作る人が、その土台となるコードをまとめて置いている場所。世界の利用者が集まって、より安全で使いやすく改善します。
 
-★★★★★  **今日★532** / 累計★75,462 / 成長率0.7%  `定着`
+> ⚙️ルール採点 ★2(累計★91676)
 
-Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
-> ⚙️ルール採点 ★5(環境プロファイル合致・累計★75462・今日★532(バズ)・3週以上定着)
+## 🌱 定着中(3週以上・1件)
 
-### ⚙️ [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+### ⚙️ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
-★★★★★  **今日★329** / 累計★14,268 / 成長率2.3%  `定着`
+★★★★★  **今日★736** / 累計★124,485 / 成長率0.6%  `定着`
 
-A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+完全ローカル型の音声制作ツール
 
-> ⚙️ルール採点 ★5(AI関連キーワード4件・環境プロファイル合致・累計★14268・3週以上定着)
+📖 詳説: ElevenLabsの代替となるオープンソース・完全ローカル音声スタジオです。音声クローン、音声デザイン、動画の吹き替え、音声入力、文字起こし、Audiobook生成を646言語で利用できます。
 
-### ⚙️ [cursor/plugins](https://github.com/cursor/plugins)
+💡 かみ砕くと: 音声をすべて自分のパソコン内で作れる、数学の作業場です。人の声を真似た音声や、音声入力による文字起こしもできます。
 
-★★★★☆  **今日★177** / 累計★20,374 / 成長率0.9%  `定着`
+> ⚙️ルール採点 ★5(環境プロファイル合致・累計★124485・今日★736(バズ)・3週以上定着)
 
-Cursor plugin specification and official plugins
 
-> ⚙️ルール採点 ★4(環境プロファイル合致・累計★20374・3週以上定着)
+## 🆕 新着(12件)
 
+### ⚙️ [Niko1221/Strata](https://github.com/Niko1221/Strata)
 
-## 🆕 新着(9件)
+★★★★★  **今日★1171** / 累計★53,731 / 成長率2.2%  `初見`
 
-### ⚙️ [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+任意の端末で大型AIモデルを実行
 
-★★★★★  **今日★556** / 累計★77,451 / 成長率0.7%  `初見`
+📖 詳説: Windows、Linux、macOS向けのAI推論エンジン「Strata」を提供一个-clickで導入し、Intel、AMD、NVIDIA、Appleの各ハードウェア上で大型AIモデルを利用できます。ローカル環境でのモデル実行を簡素化できます。
 
-AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+💡 かみ砕くと: 自分のパソコンに大型のAIモデル Zaludovati一つ一つ
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★77451・今日★556(バズ))
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★53731・今日★1171(バズ))
 
-### ⚙️ [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+### ⚙️ [Infisical/infisical](https://github.com/Infisical/infisical)
 
-★★★★★  **今日★559** / 累計★18,624 / 成長率3.0%  `2週連続`
+★★★★★  **今日★702** / 累計★32,558 / 成長率2.2%  `初見`
 
-AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+認証情報を守る开源安全管理基盤
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★18624・今日★559(バズ))
+📖 詳説: シークレット、証明書、アクセス制御、AIエージェントの認証情報を管理するオープンソース・プラットフォームです。-centralizedな鍵管理とライフサイクル管理を提供し、アプリケーション開発や運用全体のセキュリティを向上できます。
 
-### ⚙️ [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+💡 かみ砕くと: Tradeの鍵やパスワード、証明書などを一か所に安全に保管し、使う人・AI可以通过をまとめて管理できる仕組みです。
 
-★★★★☆  **今日★355** / 累計★72,959 / 成長率0.5%  `2週連続`
+> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★32558・今日★702(バズ))
 
-🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+### ⚙️ [jundot/omlx](https://github.com/jundot/omlx)
 
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★72959)
+★★★★☆  **今日★307** / 累計★24,744 / 成長率1.2%  `初見`
 
-### ⚙️ [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
+Apple Silicon向けLLM推論サーバ
 
-★★★★☆  **今日★717** / 累計★9,167 / 成長率7.8%  `2週連続`
+📖 詳説: Apple Silicon向けに、連続バッチ処理とSSDキャッシュを備えたLLM推論サーバを提供します。macOSのメニューバーから管理でき、モデル资源配置やサーバ運用をGUIで行えます。
 
-Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+💡 かみ砕くと: 苹果.catalogが作った、自分のパソコンでAIを動かすための道具です。複数の依頼をまとめて処理し、ipuを保存して次的な動きもpuuします。
 
-> ⚙️ルール採点 ★4(AI関連キーワード2件・環境プロファイル合致・今日★717(バズ))
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★24744)
 
-### ⚙️ [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
+### ⚙️ [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-★★★★☆  **今日★308** / 累計★16,700 / 成長率1.8%  `2週連続`
+★★★★☆  **今日★405** / 累計★61,324 / 成長率0.7%  `2週連続`
 
-The open-source agent for CI/CD reliability.
+コーディングAI向けChrome DevTools連携
 
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★16700)
+📖 詳説: Chrome DevToolsの機能をコーディングエージェントへ提供するためのMCPサーバーです。ブラウザの構造やネットワーク、通信の問題をAIに調査・分析させ、Webアプリの実装やデバッグを自動化できます。
 
-### ⚙️ [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
+💡 かみ砕くと: AIにWebアプリケーションの不具合や仕組みを調べられるようにした道具です。人がブラウザを見て確認する作業の一部もAIに任せられます。
 
-★★★★☆  **今日★461** / 累計★80,338 / 成長率0.6%  `2週連続`
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★61324)
 
-There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
+### ⚙️ [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
 
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★80338)
+★★★★☆  **今日★2810** / 累計★7,235 / 成長率38.8%  `初見`
 
-### ⚙️ [nginx/nginx](https://github.com/nginx/nginx)
+工程・発案をAI用構成へ変換
 
-★★★☆☆  **今日★96** / 累計★33,866 / 成長率0.3%  `2週連続`
+📖 詳説: 任意のプロセス、アイデア、問題をICMワークスペースへ設計するエージェントスキルです。フォルダ構成をエージェントアーキテクチャとして割り当て、既存フォルダも同じ構造へ再編成できます。
 
-The official NGINX Open Source repository.
+💡 かみ砕くと: 作業の手順や考えを、AIが迷わず扱える整理されたフォルダに組み替える仕組みです。今ある作業フォルダもpersistentな形に整えられます。
 
-> ⚙️ルール採点 ★3(環境プロファイル合致・累計★33866)
+> ⚙️ルール採点 ★4(AI関連キーワード2件・環境プロファイル合致・今日★2810(バズ))
 
-### ⚙️ [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
+### ⚙️ [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
-★★★☆☆  **今日★100** / 累計★13,157 / 成長率0.8%  `2週連続`
+★★★★☆  **今日★476** / 累計★81,645 / 成長率0.6%  `2週連続`
 
-OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+LLM・拡散モデルの実行訓練UI
 
-> ⚙️ルール採点 ★3(環境プロファイル合致・累計★13157)
+📖 詳説: LLMと拡散モデルをローカルで実行・訓練するためのGUIを提供します。GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUXなど、多くの形式やモデルに対応します。
 
-### ⚙️ [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
+💡 かみ砕くと: 自分でパソコン上にAIモデルを置くための画面です。大きなモデルを動かしたり、自分のデータを使ってさらに学びさせたりできます。
 
-★★★☆☆  **今日★609** / 累計★21,090 / 成長率2.9%  `2週連続`
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★81645)
 
-The only downloader you need. 下载器的集大成者。
+### ⚙️ [thesysdev/openui](https://github.com/thesysdev/openui)
 
-> ⚙️ルール採点 ★3(累計★21090・今日★609(バズ))
+★★★★☆  **今日★1055** / 累計★19,243 / 成長率5.5%  `初見`
+
+生成AI向けUIのオープン標準
+
+📖 詳説: 生成AIがインタラクティブなユーザーインターフェースを組み立てるためのオープン标准和仕様です。アプリとAIの描画方式を共通化し、UI生成の相互運用性と再現性の向上を目指します。
+
+💡 かみ砕くと: AIが画面やボタンを作る際に、どのやり方でつくればよいかをまとめた共通ルールです。differentなAIツールとアプリの間でUIを共有しやすくします。
+
+> ⚙️ルール採点 ★4(環境プロファイル合致・累計★19243・今日★1055(バズ))
+
+### ⚙️ [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
+
+★★★☆☆  **今日★357** / 累計★3,565 / 成長率10.0%  `初見`
+
+WhatsApp連携のセルフホストCRM
+
+📖 詳説: WhatsAppの共有受信箱、連絡先管理、销售パイプライン、一斉送信、no-code自動化を備えた、セルフホスト可能なCRMテンプレートです。Forkやブランド変更を行いptacondition在自己的環境で運営できます。
+
+💡 かみ砕くと: WhatsAppの顧客対応と販売管理を、自分のサーバーでまとめて行うための雛形です。定型作業はコードを書かずに自動化できます。
+
+> ⚙️ルール採点 ★3(AI関連キーワード1件・環境プロファイル合致)
+
+### ⚙️ [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+★★★☆☆  **今日★73** / 累計★7,771 / 成長率0.9%  `初見`
+
+レッドチーム向け自律型ハッキングAI
+
+📖 詳説: レッドチームのテスト 위해設計された、自律型のハッキングエージェントです。標的ならば指定した攻撃手順を実行し、Father的な権限と検証範囲の下でセキュリティ上の弱点を調査できます。
+
+💡 かみ砕くと: .allowされた対象を、AIが自分で侵入して_securityの穴を探す道具です。攻撃者は悪用せず、防御の確認やテストに使います。
+
+> ⚙️ルール採点 ★3(AI関連キーワード1件・環境プロファイル合致)
+
+### ⚙️ [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
+
+★★☆☆☆  **今日★276** / 累計★91,676 / 成長率0.3%  `初見`
+
+Bitcoin Coreの統合・開発ツリー
+
+📖 詳説: Bitcoin Coreの統合ブランチと開発用ステージングツリーを提供する公式リポジトリです。Bitcoin Improvement Proposalの統合や、新機能の検証を行えます。
+
+💡 かみ砕くと: 现行のBitcoinというAppealを作る人が、その土台となるコードをまとめて置いている場所。世界の利用者が集まって、より安全で使いやすく改善します。
+
+> ⚙️ルール採点 ★2(累計★91676)
+
+### ⚙️ [andrewyng/openworker](https://github.com/andrewyng/openworker)
+
+★★☆☆☆  **今日★498** / 累計★21,325 / 成長率2.3%  `初見`
+
+
+
+> ⚙️ルール採点 ★2(累計★21325)
+
+### ⚙️ [jesdga95/basalt](https://github.com/jesdga95/basalt)
+
+★★☆☆☆  **今日★304** / 累計★3,387 / 成長率9.0%  `初見`
+
+NVIDIA Blackwell向けローカル推論
+
+📖 詳説: NVIDIA BlackwellアーキテクチャのGPU向けに最適化されたローカルAI推論エンジンです。モデルの読み込みと生成速度を高め、ワークステーション上でAIモデルを実行できます。
+
+💡 かみ砕くと: 特定の新しい絵显卡でも、AIを速く動かすために作られた専用のエンジンです。自分のパソコン内でAIを動かしたい人向けです。
+
+> ⚙️ルール採点 ★2(環境プロファイル合致)
 
 
 ---
 
 ## 📊 在庫健全性
 
-- active/pending: **39件**
+- active/pending: **46件**
 - 平均滞在: **14日**
 - プロファイル鮮度: **0日**
 - archived: 0 / declined: 0
 
 ## 🤖 今週の評価コスト
 
-- **$0.0000** / 16件評価
-- 評価方法: rule_fallback:16
-- 週$20キャップ対比: 0.00%
+- **$0.0017** / 13件評価
+- 評価方法: rule_fallback:13
+- 週$20キャップ対比: 0.01%
