@@ -1,0 +1,84 @@
+{
+  "verdict": "ok",
+  "abort_reason": "",
+  "by_severity": {
+    "critical": [],
+    "high": [
+      {
+        "issue": "再実測日について、既存記録は2026-12-04、提示された受け入れ条件は2026-12-15です。実際の実行日と記録日のどちらが正なのかが定っておらず、-Rad条項の充足を判定できません。",
+        "quote": "ghidra は 2026-12-04 に再評価済み",
+        "suggestion": "automatedの実行日を正として公共交通日欄を決定し、実行時に取得する当日または指定された評価基準日へ統一してください。実行前の日付を実測値として記載しない運用を追加します。",
+        "vendor": "minimax"
+      },
+      {
+        "issue": "評価本文への追記とai-evalの書き戻しが、ssot-recordによる記録とも重複しており、単一の情報源が明確ではありません。既存評価節、pending/skipped状態、決定記録、日記で内容が食い違う可能性があります。",
+        "quote": "ghidra セクションに「2026-12-15 再実測（skip維持確認）」を追記",
+        "suggestion": "既存評価節を評価本文の正本とし、書き戻し台帳と決定記録には同じ実測値を参照させる構成を指定してください。各媒体の役割と参照先を明記し、値の重複更新を禁止してください。",
+        "vendor": "minimax"
+      }
+    ],
+    "med": [
+      {
+        "issue": "skip維持の判断に必要な深解析実例の検索対象が限定されています。_ssot検索が文書本文だけを查找する場合、issue、コミット、実行履歴、成果物など別媒体に存在する実例を見落とす可能性があります。",
+        "quote": "SSOT検索（v2 cli.py \"reverse-engineer-anything ネイティブバイナリ 深解析 実例\" --top 5）",
+        "suggestion": "検索対象としてSSOT文書だけでなく、課題管理、実行履歴、成果物ディレクトリも指定してください。各媒体の検索語、対象期間、件数を記録し、命中なしの再検索結果も保存してください。",
+        "vendor": "minimax"
+      },
+      {
+        "issue": "トリガー条件である「ネイティブバイナリ深解析の実例」が Grenobleだけで定型化されておらず、該当・非該当の判定基準が不足しています。",
+        "quote": "reverse-engineer-anything スキルでネイティブバイナリ深解析の実例が発生した時",
+        "suggestion": "対象バイナリの形式、解析手順、成果物の深さ、スキル利用の証拠など、skip解除に足す判定条件を明記してください。単純なコマンド実行や作業計画のみを実例としない境界も定義してください。",
+        "vendor": "minimax"
+      },
+      {
+        "issue": "二回再検索の終了条件が未定義です。検索語を変えず同じ範囲を再検索しても、独立した確認にはならず、偶然のインデックス遅延を避ける根拠がありません。",
+        "quote": "ゼロ件なら2回再検索を報告",
+        "suggestion": "再検索ごとに対象媒体、検索語、対象期間、実行時刻、件数、終了コードを記録してください。再検索は異なる表記や媒体を追加するか、明示的な時間待機後に実行する運用にしてください。",
+        "vendor": "minimax"
+      },
+      {
+        "issue": "的最新情報取得先がGitHub検索実行コマンドと api の 어느쪽なのか不明確で、外部取得停止時の扱いが定義されていません。",
+        "quote": "gh API実測（stars・pushed日・license・アーカイブ状態）を当日時点で再取得",
+        "suggestion": "取得対象(api.github.com/repos/NationalSecurityAgency/ghidra)の正式な url、認証要否、取得項目、応答から取得する値、停止時の扱い、記録先を明記してください。認証情報を出力しないことも指定してください。",
+        "vendor": "minimax"
+      }
+    ],
+    "low": [
+      {
+        "issue": "受け入れ条件に「生ログ」と「生終了符号」の保存先が示されていません。報告本文へ貼り付けるだけでは、取得時点の値と検証の再現性が弱くなります。",
+        "quote": "生 exit code を添付",
+        "suggestion": "API応答要約、検索出力、各検証の終了符号を時系列で保存し、報告にはその記録への参照と抜粋を付す形にしてください。保存先の相対パスと記録形式を先に確定してください。",
+        "vendor": "minimax"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "vendor": "gemini",
+      "backend_kind": "gemini-sdk-rest",
+      "raw_status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "fallback_used": false,
+      "error_detail": "",
+      "item_count": 0
+    },
+    {
+      "vendor": "minimax",
+      "backend_kind": "minimax-anthropic",
+      "raw_status": "ok",
+      "model": "MiniMax-M3",
+      "fallback_used": false,
+      "error_detail": "",
+      "item_count": 7
+    },
+    {
+      "vendor": "openrouter",
+      "backend_kind": "openrouter-chat",
+      "raw_status": "error-404",
+      "model": "cohere/north-mini-code:free",
+      "fallback_used": false,
+      "error_detail": "HTTP 404",
+      "item_count": 0
+    }
+  ]
+}

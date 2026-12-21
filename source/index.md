@@ -1,263 +1,211 @@
-# 📈 AI Trending Watch (2026-12-14)
+# 📈 AI Trending Watch (2026-12-21)
 
 > 毎週自動更新。あなたのClaude Code環境に特化しておすすめを評価。
 
-## 📈 今週のバズ(TOP 8件)
+## 📈 今週のバズ(TOP 12件)
 
-### ⚙️ [mksglu/context-mode](https://github.com/mksglu/context-mode)
+### ⚙️ [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-★★★★★  **今日★1067** / 累計★38,998 / 成長率2.7%  `初見`
+★★★★★  **今日★613** / 累計★53,042 / 成長率1.2%  `初見`
 
-ツール出力を検索可能なローカル領域へ保存し文脈を大幅に削減
+3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
-📖 詳説: コーディングエージェントが生成するツール出力をコンテキストウィンドウから除外し、ローカルのサンドボックスとSQLite FTS5で後から検索できます。Claude Code、Codex、Pi、OpenCodeなど複数のエージェントに対応し、通信やテレメトリは行いません。
+> ⚙️ルール採点 ★5(AI関連キーワード5件・環境プロファイル合致・累計★53042・今日★613(バズ))
 
-💡 かみ砕くと: 作業中に大量に出てくる長い記録を、 Rene の引き出しのように整理して必要なものだけ確認できます。.agentが迷わずに済むよう、届いた情報はすべて保存される仕組みです。
+### ⚙️ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★38998・今日★1067(バズ))
+★★★★★  **今日★659** / 累計★132,045 / 成長率0.5%  `定着`
 
-### ⚙️ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
-★★★★★  **今日★1323** / 累計★211,890 / 成長率0.6%  `定着`
+> ⚙️ルール採点 ★5(環境プロファイル合致・累計★132045・今日★659(バズ)・3週以上定着)
 
-必要最小限の実装を conceiveするAIエージェント向け手法
+### ⚙️ [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)
 
-📖 詳説: AIエージェントに、最小限のコードを書いて終わらせる「怠惰なシニア開発者」的思考を Alainします。既存のコードや標準機能_active活用し、再inventや過剰な抽象化を避け、保守性と効率を優先します。
+★★★★☆  **今日★327** / 累計★998 / 成長率32.8%  `初見`
 
-💡 かみ砕くと: 最初から全部を作り直すのではなく、今あるazăい资源和Leave enoughな方法を使い回します。:after akin,，短くwordsらないコードが automatically chosen。
+The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★211890・今日★1323(バズ)・3週以上定着)
+> ⚙️ルール採点 ★4(AI関連キーワード3件・環境プロファイル合致)
 
-### ⚙️ [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+### ⚙️ [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
-★★★★★  **今日★835** / 累計★87,001 / 成長率1.0%  `定着`
+★★★★☆  **今日★1369** / 累計★7,548 / 成長率18.1%  `初見`
 
-複数段階の監査と検証を行うセキュリティ診断スキル
+Cinematic launch films and motion design from code, directed by your coding agent.
 
-📖 詳説: コーディングエージェント向けに、多段階のセキュリティ監査と独立検証を行うスキルを提供します。監査結果は機械可読な形式で出力され、発見事項の再現性{<...}と妥当性を確認できます。
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★1369(バズ))
 
-💡 かみ砕くと: routeされたプログラムを_RATEWays'_{<...}に検査し、問題がないか複数の方法で確かめます。見つけた内容は、読む人がすぐ内容を把握できる整齐な一覧にまとめられます。
+### ⚙️ [1jehuang/jcode](https://github.com/1jehuang/jcode)
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★87001・今日★835(バズ)・3週以上定着)
+★★★★☆  **今日★180** / 累計★23,220 / 成長率0.8%  `2週連続`
 
-### ⚙️ [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
-★★★★★  **今日★606** / 累計★94,131 / 成長率0.6%  `定着`
+> ⚙️ルール採点 ★4(AI関連キーワード2件・環境プロファイル合致・累計★23220)
 
-世界の国際情勢をリアルタイム監視する公開情報基盤
+### ⚙️ [antirez/ds4](https://github.com/antirez/ds4)
 
-📖 詳説: リアルタイムのグローバル・インテリジェンス・ダッシュボードに加え、REST APIとMCPサーバーを提供します。 geopolitical動き、紛争、輸送の要点、市場動向、国家リスクを continuously 更新・取得できます。
+★★★★☆  **今日★202** / 累計★25,144 / 成長率0.8%  `定着`
 
-💡 かみ砕くと: 世界の出来事や経済の動きを、ひとつの画面でまとめて確認できます。自分で作った 다른プログラムからも、必要な情報をestableivelに取得できます。
+DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★94131・今日★606(バズ)・3週以上定着)
+> ⚙️ルール採点 ★4(環境プロファイル合致・累計★25144・3週以上定着)
 
-### ⚙️ [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+### ⚙️ [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)
 
-★★★★★  **今日★579** / 累計★271,642 / 成長率0.2%  `定着`
+★★★★☆  **今日★188** / 累計★13,144 / 成長率1.4%  `2週連続`
 
-利用者の作業に合わせて成長する汎用AIエージェント
+claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 
-📖 詳説: 利用者の作業環境や Jailbreak設定along adaptingし、段階的に能力を拡張するAIエージェントです。openな_構成を備えているため、導入や連携的范围を柔軟に調整できます。
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★13144)
 
-💡 かみ砕くと: 最初は=='話し相手'として働き、使ううちに tâches'_'{<...}のXvなZS.zaRAを覚えていきます。自分で自分の働き方を整え、{...}を自分に合った形に変えられます。
+### ⚙️ [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・累計★271642・今日★579(バズ)・3週以上定着)
+★★★★☆  **今日★533** / 累計★12,032 / 成長率4.4%  `初見`
 
-### ⚙️ [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
-★★★☆☆  **今日★1651** / 累計★11,560 / 成長率14.3%  `初見`
+> ⚙️ルール採点 ★4(環境プロファイル合致・累計★12032・今日★533(バズ))
 
-_called成人_icを_*_集約するクロスプラットフォームクライアント
+### ⚙️ [immich-app/immich](https://github.com/immich-app/immich)
 
-📖 詳説: 画像、動画、音声、小説、ゲームの成人コンテンツを集約するクロスプラットフォームクライアントです。統一検索、ランキング、閲覧・再生、購読、{'...'}ダウンロード、プライバシー保護に対応します。
+★★★★☆  **今日★682** / 累計★123,226 / 成長率0.5%  `2週連続`
 
-💡 かみ砕くと: favoriteの_項目をひとつの場所にまとめ、探したり読んだり聴いたりできるアプリです。気になる内容を後から取得万多hei obtienen、個人の選び方は{@link}守られます。
+High performance self-hosted photo and video management solution.
 
-> ⚙️ルール採点 ★3(AI関連キーワード1件・環境プロファイル合致・累計★11560・今日★1651(バズ)・環境非関連(1件))
+> ⚙️ルール採点 ★4(環境プロファイル合致・累計★123226・今日★682(バズ))
 
-### ⚙️ [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
+### ⚙️ [google/GNM](https://github.com/google/GNM)
 
-★★★☆☆  **今日★193** / 累計★40,169 / 成長率0.5%  `2週連続`
+★★★☆☆  **今日★1240** / 累計★4,893 / 成長率25.3%  `初見`
 
-実行環境に最適なAIモデル選定を補助するツール
+An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
-📖 詳説: 多数のモデルとプロバイダーに対応し、ひとつのコマンドで選択します。ローカルのハードウェア構成とモデルの要件を比較し、実行可能な選択肢を提示します。
+> ⚙️ルール採点 ★3(環境プロファイル合致・今日★1240(バズ))
 
-💡 かみ砕くと: 自分のPCで動かせるAIの候補を、ひとつのコマンドで絞り込めます。木の大きさに合わせて、{.noun}ものを選べるsubmissionです。
 
-> ⚙️ルール採点 ★3(環境プロファイル合致・累計★40169)
+## 🌱 定着中(3週以上・2件)
 
-### ⚙️ [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
+### ⚙️ [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
-★★☆☆☆  **今日★247** / 累計★4,161 / 成長率5.9%  `初見`
+★★★★★  **今日★659** / 累計★132,045 / 成長率0.5%  `定着`
 
-単一バイナリで運用できるセルフホスト顧客対応
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
-📖 詳説: 単一のバイナリとして導入できるオープンソースのセルフホスト型カスタマーサポート・デスクです。Intercom、Zendesk、Chatwootの代替 rejFeeler_。_adm_ivialな構成で_|m_}_ticket_や_={...}な_}_運用が可能です。
+> ⚙️ルール採点 ★5(環境プロファイル合致・累計★132045・今日★659(バズ)・3週以上定着)
 
-💡 かみ砕くと: 社内の問い合わせ窓口を、少ない手順で自分で構築できます。IntercomやZendeskのような_大きな'_'サービスより心理的な準備がlandscape_、_*_小さいチーム向けです。
+### ⚙️ [antirez/ds4](https://github.com/antirez/ds4)
 
-> ⚙️ルール採点 ★2(環境プロファイル合致)
+★★★★☆  **今日★202** / 累計★25,144 / 成長率0.8%  `定着`
 
+DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
 
-## 🌱 定着中(3週以上・5件)
+> ⚙️ルール採点 ★4(環境プロファイル合致・累計★25144・3週以上定着)
 
-### ⚙️ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
-★★★★★  **今日★1323** / 累計★211,890 / 成長率0.6%  `定着`
+## 🆕 新着(11件)
 
-必要最小限の実装を conceiveするAIエージェント向け手法
+### ⚙️ [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-📖 詳説: AIエージェントに、最小限のコードを書いて終わらせる「怠惰なシニア開発者」的思考を Alainします。既存のコードや標準機能_active活用し、再inventや過剰な抽象化を避け、保守性と効率を優先します。
+★★★★★  **今日★613** / 累計★53,042 / 成長率1.2%  `初見`
 
-💡 かみ砕くと: 最初から全部を作り直すのではなく、今あるazăい资源和Leave enoughな方法を使い回します。:after akin,，短くwordsらないコードが automatically chosen。
+3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・環境プロファイル合致・累計★211890・今日★1323(バズ)・3週以上定着)
+> ⚙️ルール採点 ★5(AI関連キーワード5件・環境プロファイル合致・累計★53042・今日★613(バズ))
 
-### ⚙️ [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+### ⚙️ [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)
 
-★★★★★  **今日★835** / 累計★87,001 / 成長率1.0%  `定着`
+★★★★☆  **今日★327** / 累計★998 / 成長率32.8%  `初見`
 
-複数段階の監査と検証を行うセキュリティ診断スキル
+The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
 
-📖 詳説: コーディングエージェント向けに、多段階のセキュリティ監査と独立検証を行うスキルを提供します。監査結果は機械可読な形式で出力され、発見事項の再現性{<...}と妥当性を確認できます。
+> ⚙️ルール採点 ★4(AI関連キーワード3件・環境プロファイル合致)
 
-💡 かみ砕くと: routeされたプログラムを_RATEWays'_{<...}に検査し、問題がないか複数の方法で確かめます。見つけた内容は、読む人がすぐ内容を把握できる整齐な一覧にまとめられます。
+### ⚙️ [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★87001・今日★835(バズ)・3週以上定着)
+★★★★☆  **今日★1369** / 累計★7,548 / 成長率18.1%  `初見`
 
-### ⚙️ [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+Cinematic launch films and motion design from code, directed by your coding agent.
 
-★★★★★  **今日★606** / 累計★94,131 / 成長率0.6%  `定着`
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・今日★1369(バズ))
 
-世界の国際情勢をリアルタイム監視する公開情報基盤
+### ⚙️ [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
 
-📖 詳説: リアルタイムのグローバル・インテリジェンス・ダッシュボードに加え、REST APIとMCPサーバーを提供します。 geopolitical動き、紛争、輸送の要点、市場動向、国家リスクを continuously 更新・取得できます。
+★★★★☆  **今日★57** / 累計★23,542 / 成長率0.2%  `2週連続`
 
-💡 かみ砕くと: 世界の出来事や経済の動きを、ひとつの画面でまとめて確認できます。自分で作った 다른プログラムからも、必要な情報をestableivelに取得できます。
+AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★94131・今日★606(バズ)・3週以上定着)
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★23542)
 
-### ⚙️ [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+### ⚙️ [1jehuang/jcode](https://github.com/1jehuang/jcode)
 
-★★★★★  **今日★579** / 累計★271,642 / 成長率0.2%  `定着`
+★★★★☆  **今日★180** / 累計★23,220 / 成長率0.8%  `2週連続`
 
-利用者の作業に合わせて成長する汎用AIエージェント
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
-📖 詳説: 利用者の作業環境や Jailbreak設定along adaptingし、段階的に能力を拡張するAIエージェントです。openな_構成を備えているため、導入や連携的范围を柔軟に調整できます。
+> ⚙️ルール採点 ★4(AI関連キーワード2件・環境プロファイル合致・累計★23220)
 
-💡 かみ砕くと: 最初は=='話し相手'として働き、使ううちに tâches'_'{<...}のXvなZS.zaRAを覚えていきます。自分で自分の働き方を整え、{...}を自分に合った形に変えられます。
+### ⚙️ [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)
 
-> ⚙️ルール採点 ★5(AI関連キーワード1件・累計★271642・今日★579(バズ)・3週以上定着)
+★★★★☆  **今日★188** / 累計★13,144 / 成長率1.4%  `2週連続`
 
-### ⚙️ [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
+claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 
-★★★★☆  **今日★65** / 累計★49,051 / 成長率0.1%  `定着`
+> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★13144)
 
-金融市場の時系列情報を扱う基盤モデル
+### ⚙️ [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
-📖 詳説: 金融市場の言語を扱うfoundation modelです。価格や取引に関する時系列パターンを学習し、予測、市场分析、金融Emma�.tasks_zeit_への応用<'_'）。
+★★★★☆  **今日★533** / 累計★12,032 / 成長率4.4%  `初見`
 
-💡 かみ砕くと: 株価や相場の動きから規則を探すAIの土台です。蓄積されたデータから_relation_をOberlindenし、金融Fiber['...']排队。_support'_'{...}
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
-> ⚙️ルール採点 ★4(環境プロファイル合致・累計★49051・3週以上定着)
+> ⚙️ルール採点 ★4(環境プロファイル合致・累計★12032・今日★533(バズ))
 
+### ⚙️ [immich-app/immich](https://github.com/immich-app/immich)
 
-## 🆕 新着(7件)
+★★★★☆  **今日★682** / 累計★123,226 / 成長率0.5%  `2週連続`
 
-### ⚙️ [mksglu/context-mode](https://github.com/mksglu/context-mode)
+High performance self-hosted photo and video management solution.
 
-★★★★★  **今日★1067** / 累計★38,998 / 成長率2.7%  `初見`
+> ⚙️ルール採点 ★4(環境プロファイル合致・累計★123226・今日★682(バズ))
 
-ツール出力を検索可能なローカル領域へ保存し文脈を大幅に削減
+### ⚙️ [google/GNM](https://github.com/google/GNM)
 
-📖 詳説: コーディングエージェントが生成するツール出力をコンテキストウィンドウから除外し、ローカルのサンドボックスとSQLite FTS5で後から検索できます。Claude Code、Codex、Pi、OpenCodeなど複数のエージェントに対応し、通信やテレメトリは行いません。
+★★★☆☆  **今日★1240** / 累計★4,893 / 成長率25.3%  `初見`
 
-💡 かみ砕くと: 作業中に大量に出てくる長い記録を、 Rene の引き出しのように整理して必要なものだけ確認できます。.agentが迷わずに済むよう、届いた情報はすべて保存される仕組みです。
+An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
-> ⚙️ルール採点 ★5(AI関連キーワード2件・環境プロファイル合致・累計★38998・今日★1067(バズ))
+> ⚙️ルール採点 ★3(環境プロファイル合致・今日★1240(バズ))
 
-### ⚙️ [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+### ⚙️ [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 
-★★★★☆  **今日★78** / 累計★53,373 / 成長率0.1%  `初見`
+★★★☆☆  **今日★511** / 累計★3,322 / 成長率15.4%  `初見`
 
-Web应用的脆弱性を实证するAIペンテスター
+The #1 Open Source Pentest Harness
 
-📖 詳説: WebアプリケーションとAPIのソースコードを分析し、攻撃経路と潜在的な脆弱性を特定します。推測にとどまらず、実際の攻撃を自動実行してproduction前の影響を検証します。
+> ⚙️ルール採点 ★3(環境プロファイル合致・今日★511(バズ))
 
-💡 かみ砕くと: Preventionの_穴をbyterとめて、実際に悪用できるかを確かめる検査ツールです。コードを書かなくても使えるため*{{...}}問題点を利用.NumberのPV前十のようにthermalにUTILITYできます。
+### ⚙️ [google-research/harness2](https://github.com/google-research/harness2)
 
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★53373)
+★★☆☆☆  **今日★352** / 累計★31,288 / 成長率1.1%  `初見`
 
-### ⚙️ [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)
 
-★★★★☆  **今日★27** / 累計★10,274 / 成長率0.3%  `初見`
 
-完全オフラインで運用できるPython AIエージェント基盤
-
-📖 詳説: 規制の高い組織や、データを自分の環境で扱いたい利用者に向けたオープンソースのPythonエージェントフレームワークです。複数のAIエージェントを構成でき、すべてローカル実行に対応します。
-
-💡 かみ砕くと: 資料や顧客情報を自分のPCから出さずにAIを使えます。複数のpublication Tribe_like_を{'...'}組み、どの作業を手伝わせるか選べます。
-
-> ⚙️ルール採点 ★4(AI関連キーワード1件・環境プロファイル合致・累計★10274)
-
-### ⚙️ [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
-
-★★★☆☆  **今日★1651** / 累計★11,560 / 成長率14.3%  `初見`
-
-_called成人_icを_*_集約するクロスプラットフォームクライアント
-
-📖 詳説: 画像、動画、音声、小説、ゲームの成人コンテンツを集約するクロスプラットフォームクライアントです。統一検索、ランキング、閲覧・再生、購読、{'...'}ダウンロード、プライバシー保護に対応します。
-
-💡 かみ砕くと: favoriteの_項目をひとつの場所にまとめ、探したり読んだり聴いたりできるアプリです。気になる内容を後から取得万多hei obtienen、個人の選び方は{@link}守られます。
-
-> ⚙️ルール採点 ★3(AI関連キーワード1件・環境プロファイル合致・累計★11560・今日★1651(バズ)・環境非関連(1件))
-
-### ⚙️ [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
-
-★★★☆☆  **今日★193** / 累計★40,169 / 成長率0.5%  `2週連続`
-
-実行環境に最適なAIモデル選定を補助するツール
-
-📖 詳説: 多数のモデルとプロバイダーに対応し、ひとつのコマンドで選択します。ローカルのハードウェア構成とモデルの要件を比較し、実行可能な選択肢を提示します。
-
-💡 かみ砕くと: 自分のPCで動かせるAIの候補を、ひとつのコマンドで絞り込めます。木の大きさに合わせて、{.noun}ものを選べるsubmissionです。
-
-> ⚙️ルール採点 ★3(環境プロファイル合致・累計★40169)
-
-### ⚙️ [antoniaci/blackbird](https://github.com/antoniaci/blackbird)
-
-★★★☆☆  **今日★61** / 累計★10,830 / 成長率0.6%  `初見`
-
-An OSINT tool to search for accounts by username and email in social networks.
-
-> ⚙️ルール採点 ★3(環境プロファイル合致・累計★10830)
-
-### ⚙️ [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
-
-★★☆☆☆  **今日★247** / 累計★4,161 / 成長率5.9%  `初見`
-
-単一バイナリで運用できるセルフホスト顧客対応
-
-📖 詳説: 単一のバイナリとして導入できるオープンソースのセルフホスト型カスタマーサポート・デスクです。Intercom、Zendesk、Chatwootの代替 rejFeeler_。_adm_ivialな構成で_|m_}_ticket_や_={...}な_}_運用が可能です。
-
-💡 かみ砕くと: 社内の問い合わせ窓口を、少ない手順で自分で構築できます。IntercomやZendeskのような_大きな'_'サービスより心理的な準備がlandscape_、_*_小さいチーム向けです。
-
-> ⚙️ルール採点 ★2(環境プロファイル合致)
+> ⚙️ルール採点 ★2(累計★31288)
 
 
 ---
 
 ## 📊 在庫健全性
 
-- active/pending: **58件**
+- active/pending: **78件**
 - 平均滞在: **14日**
 - プロファイル鮮度: **0日**
 - archived: 0 / declined: 0
 
 ## 🤖 今週の評価コスト
 
-- **$0.0019** / 12件評価
-- 評価方法: rule_fallback:12
+- **$0.0019** / 13件評価
+- 評価方法: rule_fallback:13
 - 週$20キャップ対比: 0.01%

@@ -1,0 +1,37 @@
+NG
+
+## issues
+
+1. **「2ラウンド」主張と台帳証跡の乖離（最重要）** — 報告・評価md（`30_RESEARCH/MCPサーバー/2026-06-24_GitHub急上昇AIリポジトリ10選評価.md:1002`）・記録md（`01_DECISIONS/claude-code/2026-12-15_ghidra再評価skip継続とpending台帳残留修復.md:30`）が「nemotron-3.5-super-vl・2ラウンド」「Lite両ラウンドが指摘」「両ラウンド一致」と主張する一方、台帳 `~/.claude/state/multi-llm-review.jsonl` の本次ラウンド窓（10:05以降）の nemotron 行は **fail×2（10:10:57 raw・10:11:35 raw）+ ok×1（10:12:01）の3件のみ**。判断材料として成立する ok 行は1件で、ai-eval SKILL.md 自体が「ok行がゼロ→証跡なし扱い」と定義する以上、fail 行の内容を「ラウンド」として比較根拠（「両ラウンド一致」）に使うことは台帳と突合できない。fail 2件のうち1件の内容が第2ラウンドの「指摘採用」に混入していないかの説明が報告にない。
+
+2. **計画受入条件の未充足: SSOT検索の N→M 再検索証跡ゼロ** — plan.md の受け入れ条件「SSOT検索結果（1回目N件→再検索M件）が報告されている」に対し、報告・評価md・記録mdのいずれにも検索経路（v2 cli.py / v1 search.py）・1回目件数・再検索件数が記録されていない。評価mdは「ネイティブ深解析実例は2026-12-15走査でもゼロ」と**ゼロ件断定**しているが、層1「ゼロ件断定の固定プロトコル再検索必須」および自計画の受入条件を満たす証跡がない（W1バックログ走査の「該当ヒットは資格情報露出対応とStrixのみ」の列挙はあるが、これは別経路で再検索の件数報告にはなっていない）。
+
+3. **省略行の4要素違反** — 報告の検証範囲宣言の省略行2件（異常系①「ふくけい明示持ち込み例外…」・異常系③「破壊経路が存在しない…」）が、層1「省略行の4要素必須化」の必須ラベル **対象:/根拠:/代替:/リスク:** を欠く（理由欄のみ・機械検査対象形式に非適合）。
+
+4. **計画と実行の乖離（軽微・2件）** — ①計画手順5は記録先 `01_DECISIONS/ai-trending/` を宣言したが実際は `01_DECISIONS/claude-code/` に記録（ssot-record の振り分け判断で変更されたなら報告に記載がない）。②計画リスク欄で「報告時に明記」と約束した「既eval済みリポの再実測で spec v1.2 G2『毎日1件必ず提示』が充足されるか」のふくけい確認が、完了報告では「📋 あなたがやること: 特になし」として握り消されている（記録md L26は起票経緯の引用のみ・判断要求なし）。
+
+## 検証で実在確認できた主要証跡（乖離判定の基準として実施）
+
+- 評価md追記実在（L994-1002・stars 103,063−102,043=+1,020 の算術整合）・コミット `38d1c412`/`3b4b38b8` が origin/main HEAD 到達済み（`git log origin/main -2` 実測）
+- 台帳状態: pending 66件・ghidra 0件・skipped に ghidra 1件（url完備・skip_count=2・source=adhoc・skipped_date=2026-12-15）・LEFTOVERS 残留なし
+- 書戻しバックアップ実在: `~/.claude/state/ai-eval-writeback-backup/skipped-urlfix-55115fa1.json`（Dec 15 10:15・当初 vault 内検索で不在に見えたが state 配下で確認）
+- MLR ok行: `latest_ok_ts: 2026-12-15T10:12:01+0900 | llm: openrouter | within_round: True` / `LAST_OK_EXIT=0`（SKILL.md規定コマンドを審査側で再実行）
+
+## 検証範囲宣言:
+
+- **タイプ**: II（diff・hash／ファイル実在・台帳突合＝証跡ファイル照合）＋判断部III（乖離判定・反証添付）
+- **正常系**:
+  - 評価md追記・コミット2件push: 検証済（`git log origin/main -2` 出力で HEAD=3b4b38b8 実確認）
+  - 台帳書戻し状態（pending 66・skipped 1・skip_count=2）: 検証済（python による JSON 実読み出力）
+  - MLR ok行 within_round=True: 検証済（EXIT=0・上記生出力）
+  - バックアップ実在: 検証済（ls + json読み出し・1件目の vault 内 find はゼロ件だったため state 配下に経路を変えて再検索＝N→M 実施）
+- **異常系**:
+  - fail行を「ラウンド」として扱う比較根拠の有効性: **fail扱い**（台帳 ok 1件のみ・証跡不足として issue 1 に採録）
+  - ゼロ件断定の再検索証跡: **fail扱い**（報告側証跡ゼロを3経路 grep で確認し issue 2 に採録）
+- **境界**: 省略行4要素の形式判定は報告文面の目視照合のみで check-fail-coverage.sh を本審査内では再実行していない（issue 3 の根拠は層1規定文言との直接突合）
+- **省略（ 対象: ai-trending-guide 側の pytest.log 中身検証（「no tests ran」の見方） / 根拠: `cat logs/pytest.log`→「no tests ran in 0.01s」を確認済み / 代替: gate-result.json の reasons「allowlist外・ゲートskip」突合で済ませた（追加工数ゼロ）・採用 / リスク: ゲートskipが不当な場合に気付けるのは allowlist 設定変更時の別審査・実質影響ゼロ（コード変更なしの運用系）**）
+- **反証（タイプIII）**: この判定が誤りの場合の観測事実＝①nemotron ok行が台帳に2件以上実在する（本審査の読み取り漏れ）②SSOT検索のN→M報告が記録md・日記等の未照合経路に実在する——いずれも発見可能
+
+📊 文脈: hook実測なし（UserPromptSubmit hookのcontext_usage値が本セッションに届いていないため）
+
+🟡[GLM]
